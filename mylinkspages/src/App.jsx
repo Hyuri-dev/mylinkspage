@@ -14,14 +14,13 @@ function App() {
 
   return (
     <>
-    <main>
+    <main className='mx-auto flex min-h-screen w-full max-w-120 flex-col items-center px-4 pt-8 pb-12'>
         <Perfil user="Hyuridev" name={"Jefferson Páez"}/>
-    </main>
 
-      <section>
+      <section className='mt-6 flex w-full flex-col gap-3'>
         {LINKS.map((item) => (
           <Button
-            key={item.id}
+          key={item.id}
             title={item.title}
             link={item.link}
             alternativeText={""}
@@ -29,6 +28,11 @@ function App() {
         ))}
 
       </section>
+
+      <footer>
+        <p className='mt-auto pt-8 text-center text-sm opacity-75'>Developed with ♥ for Hyuridev</p>
+      </footer>
+          </main>
     </>
   )
 }

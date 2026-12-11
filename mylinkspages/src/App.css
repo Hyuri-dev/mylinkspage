@@ -1,1 +1,18 @@
+@import "tailwindcss";
 
+.app-container {
+  width: 100%;
+  max-width: 480px;
+  padding: 32px 16px 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.links-section {
+  width: 100%;
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
